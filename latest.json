@@ -1,5 +1,5 @@
 {
-  "version": "0.18.4",
-  "app": "https://raw.githubusercontent.com/N1nety0ne/tablestone-game-companion/main/firmware/tablestone-app-v0.18.4.bin",
+  "version": "0.18.5",
+  "app": "https://raw.githubusercontent.com/N1nety0ne/tablestone-game-companion/main/firmware/tablestone-app-v0.18.5.bin",
   "board": "esp32-s3-touch-lcd-2.8b"
 }
