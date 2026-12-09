@@ -2,6 +2,6 @@
   "version": "0.22.1",
   "app": "https://raw.githubusercontent.com/N1nety0ne/tablestone-game-companion/main/firmware/tablestone-app-v0.22.1.bin",
   "board": "esp32-s3-touch-lcd-2.8b",
-  "knob_version": "0.29.0",
-  "knob_app": "https://raw.githubusercontent.com/N1nety0ne/tablestone-game-companion/main/firmware/tablestone-knob-app-v0.29.0.bin"
+  "knob_version": "0.30.0",
+  "knob_app": "https://raw.githubusercontent.com/N1nety0ne/tablestone-game-companion/main/firmware/tablestone-knob-app-v0.30.0.bin"
 }
