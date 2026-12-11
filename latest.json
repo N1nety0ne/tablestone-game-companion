@@ -1,7 +1,7 @@
 {
-  "version": "0.23.0",
-  "app": "https://raw.githubusercontent.com/N1nety0ne/tablestone-game-companion/main/firmware/tablestone-app-v0.23.0.bin",
+  "version": "0.24.0",
+  "app": "https://raw.githubusercontent.com/N1nety0ne/tablestone-game-companion/main/firmware/tablestone-app-v0.24.0.bin",
   "board": "esp32-s3-touch-lcd-2.8b",
-  "knob_version": "0.32.0",
-  "knob_app": "https://raw.githubusercontent.com/N1nety0ne/tablestone-game-companion/main/firmware/tablestone-knob-app-v0.32.0.bin"
+  "knob_version": "0.33.0",
+  "knob_app": "https://raw.githubusercontent.com/N1nety0ne/tablestone-game-companion/main/firmware/tablestone-knob-app-v0.33.0.bin"
 }
